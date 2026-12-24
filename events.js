@@ -35,6 +35,14 @@ window.EVENTS = {
     title: "동아리 재능기부 행사",
     desc: "강동구 동아리들이 퍼스널컬러 진단, 핸드메이드 공예 등 저마다의 재능으로 체험 부스를 열고 이웃과 온기를 나눴습니다. 2025년 12월의 첫 행사는 함께:온이 처음 연 연합 행사이자 지금까지 함께하는 동아리 네트워크가 시작된 자리였고, 동아리 재능기부 행사는 이후에도 여러 차례 이어지고 있습니다.",
     hash: "#재능기부 #동아리연합 #나눔",
-    images: [{ src: "img/ev-booth.svg", alt: "체험부스 일러스트", caption: "재능기부 체험부스 (일러스트)" }]
+    images: [
+      { src: "img/ev-booth.svg", alt: "체험부스 일러스트", caption: "재능기부 체험부스 (일러스트)" },
+      { src: "img/events/booth/1.webp", alt: "자개공예 체험 재능기부 부스", caption: "자개공예 체험 부스" },
+      { src: "img/events/booth/2.webp", alt: "기초소묘 소모임 체험 부스", caption: "기초소묘 체험 부스" },
+      { src: "img/events/booth/3.webp", alt: "체험 부스에서 참여자가 신청서를 쓰는 모습", caption: "체험 부스 현장" },
+      { src: "img/events/booth/4.webp", alt: "무대 공연을 즐기는 관객들", caption: "무대 공연과 관객" },
+      { src: "img/events/booth/5.webp", alt: "광장에 설치된 행사 부스 천막", caption: "행사장 전경" },
+      { src: "img/events/booth/6.webp", alt: "부스 안내 리플렛", caption: "부스 안내 리플렛" }
+    ]
   }
 };
