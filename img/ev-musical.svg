@@ -35,4 +35,4 @@
 <path d="M92 124q12 10 24 0" stroke="#E8765F" stroke-width="3.4" fill="none" stroke-linecap="round"/>
 <circle cx="76" cy="115" r="8" fill="#FF9C86" opacity=".45"/><circle cx="132" cy="115" r="8" fill="#FF9C86" opacity=".45"/>
 
-</g><g transform="translate(300 330)"><rect x="-26" y="-18" width="52" height="38" rx="7" fill="#9fb0bd" stroke="#555" stroke-width="3"/><circle cx="-10" cy="-2" r="4" fill="#555"/><circle cx="10" cy="-2" r="4" fill="#555"/></g><path transform="translate(300 60)" d="M0 -14Q1 -1 14 0Q1 1 0 14Q-1 1 -14 0Q-1 -1 0 -14z" fill="#FFC93C"/><path transform="translate(110 100)" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10z" fill="#fff"/><path transform="translate(520 150)" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10z" fill="#fff"/></svg>
+</g><path transform="translate(300 60)" d="M0 -14Q1 -1 14 0Q1 1 0 14Q-1 1 -14 0Q-1 -1 0 -14z" fill="#FFC93C"/><path transform="translate(110 100)" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10z" fill="#fff"/><path transform="translate(520 150)" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10z" fill="#fff"/></svg>
