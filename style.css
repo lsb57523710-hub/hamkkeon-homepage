@@ -222,3 +222,10 @@ footer .logo{color:var(--ink)}
 .m-info p{color:#444;font-size:15px}
 .m-hash{margin-top:16px;color:#c98f00!important;font-weight:600}
 @media(max-width:800px){.m-box{grid-template-columns:1fr}.m-info{padding:24px 22px 28px}}
+
+/* 전구 캐릭터 */
+.hero-text{position:relative}
+.mascot{position:absolute;right:4%;top:-34px;width:110px;height:132px;color:var(--ink);overflow:visible;transform-origin:50% 90%;animation:bob 3.2s ease-in-out infinite;filter:drop-shadow(0 0 18px rgba(255,201,60,.85))}
+.mascot .rays{display:block;animation:glow 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-5deg)}50%{transform:translateY(-12px) rotate(5deg)}}
+@media(max-width:900px){.mascot{width:78px;height:94px;right:0;top:-28px}}
