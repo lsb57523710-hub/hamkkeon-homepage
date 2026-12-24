@@ -171,3 +171,29 @@ footer .logo{color:var(--ink)}
 }
 @media(max-width:520px){.timeline,.clubs{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* v2 */
+.hero-art{height:auto}
+.hero-art img{width:100%;border-radius:8px;display:block}
+.evgrid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:40px}
+.ev{display:flex;flex-direction:column;border-radius:8px;overflow:hidden;background:#fff;border:1px solid #eee;transition:.25s}
+.ev:hover{transform:translateY(-6px);box-shadow:0 14px 30px #0001}
+.ev img{width:100%;display:block;aspect-ratio:10/7;object-fit:cover}
+.ev div{padding:22px 24px 26px}
+.ev time{font-size:13px;font-weight:700;color:var(--g);margin-right:8px}
+.ev .tag{display:inline-block}
+.ev h3{margin:10px 0 8px;font-size:19px;letter-spacing:-.02em;line-height:1.4}
+.ev p{color:#666;font-size:15px}
+.next{margin-top:30px;padding:18px 22px;background:var(--soft);border-radius:6px;font-weight:600}
+.talent-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:50px;align-items:center}
+.talent-img{width:100%;border-radius:8px}
+.check{margin:26px 0}
+.check li{padding:8px 0 8px 30px;position:relative;font-weight:600}
+.check li::before{content:"✓";position:absolute;left:0;width:20px;height:20px;border-radius:50%;background:var(--y);display:grid;place-items:center;font-size:12px;top:11px}
+.btn-dark{display:inline-block;background:var(--ink);color:#fff;padding:14px 28px;border-radius:99px;font-weight:700;transition:.2s}
+.btn-dark:hover{background:var(--y);color:var(--ink)}
+.steps{margin-top:60px}
+@media(max-width:900px){.evgrid,.talent-grid{grid-template-columns:1fr}}
+.story{background:#fff}
+.timeline li{background:var(--soft)}
+.timeline .now{background:var(--ink)}
