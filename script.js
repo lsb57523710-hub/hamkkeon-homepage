@@ -35,7 +35,7 @@ f.addEventListener('submit',async e=>{
   };
   const open=id=>{
     cur=window.EVENTS[id];if(!cur)return;idx=0;last=document.activeElement;
-    $('m-date').textContent=cur.date;$('m-tag').textContent=cur.tag;$('m-title').textContent=cur.title;$('m-desc').textContent=cur.desc;$('m-hash').textContent=cur.hash||'';
+    $('m-date').textContent=cur.date||'';$('m-date').hidden=!cur.date;$('m-tag').textContent=cur.tag;$('m-title').textContent=cur.title;$('m-desc').textContent=cur.desc;$('m-hash').textContent=cur.hash||'';
     show();m.hidden=false;document.body.style.overflow='hidden';m.querySelector('.m-x').focus();
   };
   const close=()=>{m.hidden=true;document.body.style.overflow='';last&&last.focus()};
