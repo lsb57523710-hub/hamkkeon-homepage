@@ -21,3 +21,30 @@ f.addEventListener('submit',async e=>{
   }catch(err){note.textContent='전송에 실패했어요. 잠시 후 다시 시도해 주세요.'}
   btn.disabled=false;
 });
+
+// 행사 상세(사진 갤러리)
+(()=>{
+  const m=document.getElementById('modal'),$=id=>document.getElementById(id);
+  let cur=null,idx=0,last=null;
+  const show=()=>{
+    const im=cur.images[idx];
+    $('m-img').src=im.src;$('m-img').alt=im.alt||'';$('m-cap').textContent=im.caption||'';
+    m.querySelector('.prev').hidden=m.querySelector('.next').hidden=cur.images.length<2;
+    $('m-thumbs').innerHTML='';
+    if(cur.images.length>1)cur.images.forEach((t,i)=>{const b=document.createElement('button');b.innerHTML=`<img src="${t.src}" alt="">`;b.className=i===idx?'on':'';b.onclick=()=>{idx=i;show()};$('m-thumbs').appendChild(b)});
+  };
+  const open=id=>{
+    cur=window.EVENTS[id];if(!cur)return;idx=0;last=document.activeElement;
+    $('m-date').textContent=cur.date;$('m-tag').textContent=cur.tag;$('m-title').textContent=cur.title;$('m-desc').textContent=cur.desc;$('m-hash').textContent=cur.hash||'';
+    show();m.hidden=false;document.body.style.overflow='hidden';m.querySelector('.m-x').focus();
+  };
+  const close=()=>{m.hidden=true;document.body.style.overflow='';last&&last.focus()};
+  const step=d=>{idx=(idx+d+cur.images.length)%cur.images.length;show()};
+  document.querySelectorAll('.ev[data-id]').forEach(el=>{
+    el.addEventListener('click',()=>open(el.dataset.id));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(el.dataset.id)}});
+  });
+  m.addEventListener('click',e=>{if(e.target.hasAttribute('data-close'))close()});
+  m.querySelector('.prev').onclick=()=>step(-1);m.querySelector('.next').onclick=()=>step(1);
+  document.addEventListener('keydown',e=>{if(m.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'&&cur.images.length>1)step(-1);if(e.key==='ArrowRight'&&cur.images.length>1)step(1)});
+})();
