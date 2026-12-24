@@ -15,7 +15,13 @@ window.EVENTS = {
     title: "문화 소외 이웃을 위한 나눔 음악공연",
     desc: "공연을 접할 기회가 적은 이웃들을 초대해 클래식 콘서트를 열었습니다. 공연과 함께 함께:온의 지역 소모임을 소개하고 체험 신청을 받아, 문화를 누리는 경험이 동네 모임 참여로 이어지도록 했습니다.",
     hash: "#문화나눔 #문화소외해소 #지역소모임",
-    images: [{ src: "img/ev-music.svg", alt: "음악공연 일러스트", caption: "나눔 음악공연 (일러스트)" }]
+    images: [
+      { src: "img/events/music/1.webp", alt: "무대 위 보컬 공연과 객석", caption: "무대와 객석" },
+      { src: "img/events/music/2.webp", alt: "국악 기악 연주 무대", caption: "국악 기악 연주" },
+      { src: "img/events/music/3.webp", alt: "보컬 앙상블 무대", caption: "보컬 앙상블" },
+      { src: "img/events/music/4.webp", alt: "출연진 전체 무대 인사", caption: "출연진 인사" },
+      { src: "img/events/music/5.webp", alt: "프로그램을 소개하는 진행자", caption: "프로그램 소개" }
+    ]
   },
   musical: {
     date: "2026.02.01", tag: "공연",
