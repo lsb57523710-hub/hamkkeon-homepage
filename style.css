@@ -232,3 +232,6 @@ footer .logo{color:var(--ink)}
 
 .ev .tag{margin-right:0}
 .m-info time[hidden]{display:none}
+.m-box{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.m-gal,.m-info{min-width:0}
+@media(max-width:800px){.m-box{grid-template-columns:minmax(0,1fr)}}
