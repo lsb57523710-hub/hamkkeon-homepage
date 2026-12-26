@@ -28,7 +28,14 @@ window.EVENTS = {
     title: "재능기부 강연",
     desc: "재능기부로 강의해 주시는 분들과 함께 강연을 열어, 지역 주민에게 배움과 소통의 기회를 드립니다.",
     hash: "#재능기부 #지역주민 #배움과소통",
-    images: [{ src: "img/lecture.svg", alt: "강연하는 강사님 일러스트", caption: "재능기부 강연 (일러스트)" }]
+    images: [
+      { src: "img/events/lecture/1.webp", alt: "강의실에서 강연을 듣는 주민들", caption: "강연 현장" },
+      { src: "img/events/lecture/2.webp", alt: "강연에 박수를 보내는 주민들", caption: "강연에 박수를 보내는 주민들" },
+      { src: "img/events/lecture/3.webp", alt: "1:1 상담 부스에서 이야기를 나누는 모습", caption: "1:1 상담 부스" },
+      { src: "img/events/lecture/4.webp", alt: "마이크를 들고 강연하는 강사님", caption: "강연하는 강사님" },
+      { src: "img/events/lecture/5.webp", alt: "테이블에 둘러앉아 상담하는 모습", caption: "상담 체험 현장" },
+      { src: "img/events/lecture/6.webp", alt: "함께 웃으며 기념 촬영을 하는 참여자들", caption: "함께 웃는 참여자들" }
+    ]
   },
   booth: {
     date: "", tag: "나눔",
