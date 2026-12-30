@@ -48,3 +48,14 @@ f.addEventListener('submit',async e=>{
   m.querySelector('.prev').onclick=()=>step(-1);m.querySelector('.next').onclick=()=>step(1);
   document.addEventListener('keydown',e=>{if(m.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft'&&cur.images.length>1)step(-1);if(e.key==='ArrowRight'&&cur.images.length>1)step(1)});
 })();
+
+// 소개 영상: 화면에 보이면 자동으로 재생하고 계속 반복합니다.
+document.querySelectorAll('video[autoplay]').forEach(function(v){
+  v.muted=true; v.loop=true;
+  var go=function(){var p=v.play(); if(p&&p.catch)p.catch(function(){});};
+  go();
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(es){es.forEach(function(e){e.isIntersecting?go():v.pause();});},{threshold:.2}).observe(v);
+  }
+  document.addEventListener('touchstart',go,{once:true,passive:true});
+});
