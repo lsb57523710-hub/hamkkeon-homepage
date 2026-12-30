@@ -236,3 +236,7 @@ footer .logo{color:var(--ink)}
 .m-box{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
 .m-gal,.m-info{min-width:0}
 @media(max-width:800px){.m-box{grid-template-columns:minmax(0,1fr)}}
+
+.hero p.lead{margin:20px 0 10px;color:var(--ink);font-weight:700;font-size:19px;letter-spacing:-.02em}
+.hero p.sub{margin:0 0 28px}
+@media(max-width:760px){.hero h1{margin-top:34px}}
