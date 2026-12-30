@@ -9,11 +9,11 @@ window.EVENTS = {
     desc: "명사를 초청해 음악과 삶의 이야기를 나누는 토크 강연을 열었습니다. 객석을 가득 채운 주민들과 함께하며, 함께:온이 지역의 배움과 소통의 장으로 자리 잡고 있음을 보여준 행사였습니다.",
     hash: "#명사특강 #평생학습 #주민소통",
     images: [
-      { src: "img/events/talk/1.webp", alt: "무대에서 대화를 나누는 토크 콘서트 진행자", caption: "토크 콘서트 무대" },
-      { src: "img/events/talk/2.webp", alt: "박수를 치는 관객들", caption: "박수 치는 관객들" },
-      { src: "img/events/talk/3.webp", alt: "휴대폰 불빛을 켠 객석과 공연 무대", caption: "휴대폰 불빛으로 함께한 공연" },
-      { src: "img/events/talk/4.webp", alt: "로비에서 입장을 기다리는 참석자들", caption: "입장 안내 현장" },
-      { src: "img/events/talk/5.webp", alt: "참여 카드를 들고 있는 모습", caption: "감정 기록 참여 카드" }
+      { src: "img/events/talk/1.webp?v=4", alt: "무대에서 대화를 나누는 토크 콘서트 진행자", caption: "토크 콘서트 무대" },
+      { src: "img/events/talk/2.webp?v=4", alt: "박수를 치는 관객들", caption: "박수 치는 관객들" },
+      { src: "img/events/talk/3.webp?v=4", alt: "휴대폰 불빛을 켠 객석과 공연 무대", caption: "휴대폰 불빛으로 함께한 공연" },
+      { src: "img/events/talk/4.webp?v=4", alt: "로비에서 입장을 기다리는 참석자들", caption: "입장 안내 현장" },
+      { src: "img/events/talk/5.webp?v=4", alt: "참여 카드를 들고 있는 모습", caption: "감정 기록 참여 카드" }
     ]
   },
   music: {
