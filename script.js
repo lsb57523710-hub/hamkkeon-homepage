@@ -59,3 +59,11 @@ document.querySelectorAll('video[autoplay]').forEach(function(v){
   }
   document.addEventListener('touchstart',go,{once:true,passive:true});
 });
+
+// 맨 위로 가기 버튼
+(function(){
+  var b=document.getElementById('totop'); if(!b) return;
+  var t=function(){b.classList.toggle('show',window.scrollY>500);};
+  window.addEventListener('scroll',t,{passive:true}); t();
+  b.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
